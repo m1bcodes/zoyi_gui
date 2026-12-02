@@ -6,3 +6,5 @@ zoyi_gui
 zoyi_gui.exe
 *.log
 .DS_Store
+ZOYI_GUI-x86_64.AppImage
+*.pro.user
